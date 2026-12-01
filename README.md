@@ -23,6 +23,7 @@ The officers' page lives at an unlisted URL (`site.hqPath` in `src/lib/site.ts`;
 
 ## Files and links to fill in
 
+- **Offline preview for officers:** `npm run build && npm run preview` writes `preview/Detachment-725-Website-Preview.html`, a single file of the whole public site that opens by double-click with no server. Email it as an attachment (or the .zip if Gmail objects).
 - **Photos:** drop JPGs into `public/photos/`, then run `npm run photos` once. It writes WebP copies (full size and 800px) plus `manifest.json` so pages can serve the small, fast version and never shift while loading. Commit the generated files with the JPG.
 - **Newsletters:** drop Scuttlebutt PDFs into `public/newsletters/` (see its README for the filename rule). The Scuttlebutt page builds its archive from that folder.
 - **Downloads:** `public/downloads/` holds the membership application, welcome packet, uniform deck, scholarship application, and golf flyer (see its README). A link only appears once the file exists.
