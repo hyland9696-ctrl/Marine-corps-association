@@ -19,7 +19,7 @@ const heroPhotos = [
 const stats = [
   { value: "1775", label: "Marine Corps founded" },
   { value: "1937", label: "League chartered by Congress" },
-  { value: "2021", label: "Young Marines unit chartered" },
+  { value: site.dues.annual, label: "Annual dues, that's it" },
   { value: scholarship.amount, label: "Scholarships awarded" },
 ];
 
@@ -36,14 +36,14 @@ const features = [
     photo: "/photos/golf-flyer-2026.jpg",
     eyebrow: golf.date,
     title: "Annual fundraising golf tournament",
-    text: `Four-person scramble at ${golf.course}. Every team and hole sponsor funds scholarships, Focus Marines, Toys for Tots, and the Young Marines.`,
+    text: `Four-person scramble at ${golf.course}. Every team and hole sponsor funds scholarships, Focus Marines, and Toys for Tots.`,
   },
   {
-    href: "/young-marines",
-    photo: "/photos/family-picnic.jpg",
-    eyebrow: "Youth Program",
-    title: "Largest Young Marines unit in Missouri",
-    text: "Founded by three of our members in 2021 and now one of the top-ranked units in the Midwest Regiment.",
+    href: "/support",
+    photo: "/photos/toys-for-tots.jpg",
+    eyebrow: "Toys for Tots",
+    title: "Every kid in the county gets a Christmas",
+    text: "We collect and distribute toys across St. Charles County every holiday season. Drop boxes, sorting days, and delivery, all Marine-run.",
   },
 ];
 
@@ -204,7 +204,7 @@ export default function HomePage() {
             />
           </Reveal>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {programs.map((p, i) => (
+            {programs.filter((p) => p.href !== "/young-marines").map((p, i) => (
               <Reveal key={p.title} delay={(i % 3) * 80}>
                 <Link href={p.href} className="block h-full">
                   <Card className="h-full">

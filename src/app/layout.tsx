@@ -35,7 +35,6 @@ export const metadata: Metadata = {
     "O'Fallon Missouri",
     "Marines",
     "veterans",
-    "Young Marines",
     "Toys for Tots",
     "Marine Corps Birthday Ball",
     "FMF Corpsmen",

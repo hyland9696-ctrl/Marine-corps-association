@@ -132,9 +132,9 @@ export const site = {
         { href: "/honor-guard", label: "Honor Guard" },
         { href: "/golf", label: "Golf Tournament" },
         { href: "/scholarship", label: "Scholarship" },
-        { href: "/young-marines", label: "Young Marines" },
         { href: "/bbq", label: "BBQ & Food Sales" },
         { href: "/focus-marines", label: "Focus Marines" },
+        { href: "/young-marines", label: "Young Marines" },
       ],
     },
     {
