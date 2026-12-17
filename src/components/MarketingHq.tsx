@@ -282,7 +282,7 @@ export default function MarketingHq() {
                 <>
                   Issue and meeting dates are pre-filled. Write the column, add events and photos,{" "}
                   <em>Send test to me</em>, then <em>Send to all subscribers</em>. Free, sent from your Gmail.{" "}
-                  <a href="https://github.com/hyland9696-ctrl/Marine-corps-association/blob/main/newsletter-engine/README.md" target="_blank" rel="noopener noreferrer" className="text-gold underline">
+                  <a href="https://github.com/stcharlesmarine-oss/Website-Backend/blob/main/newsletter-engine/README.md" target="_blank" rel="noopener noreferrer" className="text-gold underline">
                     One-time setup instructions
                   </a>
                   .
@@ -314,7 +314,7 @@ export default function MarketingHq() {
                 <ToolCard icon="$" title="Donations" desc="Your giving page for dues, sponsorships, and Toys for Tots." href={site.donateUrl || undefined} cta="Open Giving Page" setup="Connect PayPal link" />
                 <ToolCard icon="⌂" title="GoDaddy Hosting" desc="cPanel: upload the site, manage the HQ password, email accounts." href="https://sso.godaddy.com/" cta="Open GoDaddy" />
                 <ToolCard icon="G" title="Google Business Profile" desc="The listing that shows on Google Maps and local search. Keep hours and the meeting address current." href="https://business.google.com/" cta="Open Profile" />
-                <ToolCard icon="☰" title="Website Source" desc="The code and files behind the site. Where new photos and PDFs get added." href="https://github.com/hyland9696-ctrl/Marine-corps-association" cta="Open Repository" />
+                <ToolCard icon="☰" title="Website Source" desc="The code and files behind the site. Where new photos and PDFs get added." href="https://github.com/stcharlesmarine-oss/Website-Backend" cta="Open Repository" />
               </div>
             </Panel>
           )}
